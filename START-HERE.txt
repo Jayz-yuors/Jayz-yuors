@@ -1,0 +1,19 @@
+HOW TO PUBLISH
+==============
+
+1) PORTFOLIO (github.com/Jayz-yuors/Jayz-yuors.github.io)
+   Upload 2-portfolio-repo/skyline.html next to index.html.
+   Do not delete anything there.
+
+2) PROFILE (github.com/Jayz-yuors/Jayz-yuors)
+   Delete the old assets and scripts folders, then upload README.md, assets
+   and scripts from 1-profile-repo.
+
+3) TURN ON LIVE UPDATES (only once)
+   In the profile repo: Add file > Create new file.
+   Name it exactly:  .github/workflows/update-profile.yml
+   Paste in everything from update-profile.yml and commit.
+
+4) CHECK
+   Open the Actions tab. "Update profile" should show a green tick within a
+   minute or two. If it is red, open it and read the last error line.
