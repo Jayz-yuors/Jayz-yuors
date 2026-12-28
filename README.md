@@ -70,9 +70,9 @@ TrustFed was built with Devangini Jadhav and Sahitya Sahani, Urban Heat AI with 
 
 <!-- YEARS:START -->
 <details name="contribution-year" open>
-<summary><b>2026</b> &nbsp;/&nbsp; 290 contributions</summary>
+<summary><b>2026</b> &nbsp;/&nbsp; 298 contributions</summary>
 <br/>
-<a href="https://jayz-yuors.github.io/skyline.html?year=2026"><img src="./assets/contributions.svg" width="100%" alt="3D skyline of 290 GitHub contributions in 2026. Opens the draggable version." /></a>
+<a href="https://jayz-yuors.github.io/skyline.html?year=2026"><img src="./assets/contributions.svg" width="100%" alt="3D skyline of 298 GitHub contributions in 2026. Opens the draggable version." /></a>
 </details>
 
 <details name="contribution-year">
@@ -86,6 +86,7 @@ TrustFed was built with Devangini Jadhav and Sahitya Sahani, Urban Heat AI with 
 <b>Fresh commits:</b> <a href="https://github.com/Jayz-yuors/quantum-simulator">quantum-simulator</a> &nbsp;/&nbsp; <a href="https://github.com/Jayz-yuors/TIHI-804903">TIHI-804903</a> &nbsp;/&nbsp; <a href="https://github.com/Jayz-yuors/Jayz-yuors.github.io">Jayz-yuors.github.io</a> &nbsp;/&nbsp; <a href="https://github.com/Jayz-yuors/order-to-audit-system">order-to-audit-system</a> &nbsp;/&nbsp; <a href="https://github.com/Jayz-yuors/REWO-LANDER">REWO-LANDER</a>
 <!-- FRESH:END -->
 <!-- UPSTREAM:START -->
+<br/><br/><b>Merged upstream:</b><br/><a href="https://github.com/NAMAN-VERMA-02/wirecheck/pull/455">feat: detect standard library module shadowing</a> in NAMAN-VERMA-02/wirecheck<br/><a href="https://github.com/v3ravani/buttress/pull/182">Fix/inline suppression pep263</a> in v3ravani/buttress
 <!-- UPSTREAM:END -->
 
 <a href="mailto:jaykeluskar106@gmail.com"><img src="./assets/connect.svg" width="100%" alt="Let's build it together. Issues, projects, AI/ML and software engineering internships. jaykeluskar106@gmail.com" /></a>
