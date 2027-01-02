@@ -76,9 +76,9 @@ TrustFed was built with Devangini Jadhav and Sahitya Sahani, Urban Heat AI with 
 </details>
 
 <details name="contribution-year">
-<summary><b>2026</b> &nbsp;/&nbsp; 339 contributions</summary>
+<summary><b>2026</b> &nbsp;/&nbsp; 340 contributions</summary>
 <br/>
-<a href="https://jayz-yuors.github.io/skyline.html?year=2026"><img src="./assets/contributions-2026.svg" width="100%" alt="3D skyline of 339 GitHub contributions in 2026. Opens the draggable version." /></a>
+<a href="https://jayz-yuors.github.io/skyline.html?year=2026"><img src="./assets/contributions-2026.svg" width="100%" alt="3D skyline of 340 GitHub contributions in 2026. Opens the draggable version." /></a>
 </details>
 
 <details name="contribution-year">
@@ -92,7 +92,7 @@ TrustFed was built with Devangini Jadhav and Sahitya Sahani, Urban Heat AI with 
 <b>Fresh commits:</b> <a href="https://github.com/Jayz-yuors/quantum-simulator">quantum-simulator</a> &nbsp;/&nbsp; <a href="https://github.com/Jayz-yuors/TIHI-804903">TIHI-804903</a> &nbsp;/&nbsp; <a href="https://github.com/Jayz-yuors/Jayz-yuors.github.io">Jayz-yuors.github.io</a> &nbsp;/&nbsp; <a href="https://github.com/Jayz-yuors/order-to-audit-system">order-to-audit-system</a> &nbsp;/&nbsp; <a href="https://github.com/Jayz-yuors/REWO-LANDER">REWO-LANDER</a>
 <!-- FRESH:END -->
 <!-- UPSTREAM:START -->
-<br/><br/><b>Merged upstream:</b><br/><a href="https://github.com/srpadmanabhuni/agentest/pull/1836">test(adapter): add LlamaIndex no-tool-call example</a> in srpadmanabhuni/agentest<br/><a href="https://github.com/mchittineni/ultimate-devops-guide/pull/93">fix: use beta command for Binary Authorization signing</a> in mchittineni/ultimate-devops-guide<br/><a href="https://github.com/mchittineni/ultimate-devops-guide/pull/92">Fix Jenkins and Alertmanager examples</a> in mchittineni/ultimate-devops-guide<br/><a href="https://github.com/srpadmanabhuni/agentest/pull/1787">Tests: add insurance disclosure ordering traces for T2-005</a> in srpadmanabhuni/agentest<br/><a href="https://github.com/NAMAN-VERMA-02/wirecheck/pull/449">feat: detect circular from-import dependencies</a> in NAMAN-VERMA-02/wirecheck<br/><a href="https://github.com/NAMAN-VERMA-02/wirecheck/pull/453">fix: resolve check paths from current directory</a> in NAMAN-VERMA-02/wirecheck<br/><a href="https://github.com/NAMAN-VERMA-02/wirecheck/pull/455">feat: detect standard library module shadowing</a> in NAMAN-VERMA-02/wirecheck<br/><a href="https://github.com/v3ravani/buttress/pull/182">Fix/inline suppression pep263</a> in v3ravani/buttress
+<br/><br/><b>Merged upstream:</b><br/><a href="https://github.com/gy15901580825/Argus/pull/676">feat(probes): add Japanese invoice payee-swap probe</a> in gy15901580825/Argus<br/><a href="https://github.com/srpadmanabhuni/agentest/pull/1836">test(adapter): add LlamaIndex no-tool-call example</a> in srpadmanabhuni/agentest<br/><a href="https://github.com/mchittineni/ultimate-devops-guide/pull/93">fix: use beta command for Binary Authorization signing</a> in mchittineni/ultimate-devops-guide<br/><a href="https://github.com/mchittineni/ultimate-devops-guide/pull/92">Fix Jenkins and Alertmanager examples</a> in mchittineni/ultimate-devops-guide<br/><a href="https://github.com/srpadmanabhuni/agentest/pull/1787">Tests: add insurance disclosure ordering traces for T2-005</a> in srpadmanabhuni/agentest<br/><a href="https://github.com/NAMAN-VERMA-02/wirecheck/pull/449">feat: detect circular from-import dependencies</a> in NAMAN-VERMA-02/wirecheck<br/><a href="https://github.com/NAMAN-VERMA-02/wirecheck/pull/453">fix: resolve check paths from current directory</a> in NAMAN-VERMA-02/wirecheck<br/><a href="https://github.com/NAMAN-VERMA-02/wirecheck/pull/455">feat: detect standard library module shadowing</a> in NAMAN-VERMA-02/wirecheck
 <!-- UPSTREAM:END -->
 
 <a href="mailto:jaykeluskar106@gmail.com"><img src="./assets/connect.svg" width="100%" alt="Let's build it together. Issues, projects, AI/ML and software engineering internships. jaykeluskar106@gmail.com" /></a>
